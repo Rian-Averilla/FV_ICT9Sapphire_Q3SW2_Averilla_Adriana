@@ -3,112 +3,154 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Q3 Seatwork 2</title>
- <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
-</head>
-<body>
-     <style>
-        .container{
-            width:850px ;
-            height:600px ;
-            margin: auto;
-            padding: 30px;
-            background-color: azure;
-        }   
+    <title>Q3 Seatwork</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
 
-       body{
-        background-image: url('https://static.vecteezy.com/system/resources/thumbnails/011/545/805/small/abstract-luxury-glowing-lines-curved-overlapping-on-dark-blue-background-template-premium-award-design-free-vector.jpg');
-        background-size: cover;
-        background-repeat: no-repeat;
-        text-align: center;
-        color: white;
-       }
+    <style>
+        body {
+           
+            background-image: url('https://static.vecteezy.com/system/resources/previews/004/411/892/non_2x/seamless-pattern-design-of-men-s-shoe-sketch-illustration-black-texture-white-background-designs-for-wallpapers-backgrounds-covers-and-prints-on-fabric-illustration-free-vector.jpg');
+            background-size: 400px; 
+            background-attachment: fixed;
+            background-repeat: repeat;
+            text-align: center;
+           
+            color: #4a6a8a; 
+            padding-top: 20px;
+            font-family: 'Segoe UI', Tahoma,, Verdana, sans-serif;
+        }
+
+      
+        .main-box {
+            width: 90%;
+            max-width: 600px;
+            margin: auto;
+            padding: 40px;
+            background-color: rgba(224, 242, 255, 0.95); 
+            border: 2px solid #b3d9ff;
+            border-radius: 30px;
+            box-shadow: 0 15px 35px rgba(173, 216, 230, 0.4);
+        }
+
+      
+        .btn-baby-blue {
+            background-color: #a2d2ff;
+            border: none;
+            color: #4a6a8a;
+            font-weight: bold;
+            padding: 12px;
+            transition: 0.3s;
+        }
+
+        .btn-baby-blue:hover {
+            background-color: #bde0fe;
+            color: #4a6a8a;
+            transform: translateY(-2px);
+        }
+
+        .brand-badge {
+            background: #ffffff;
+            border: 1px solid #a2d2ff;
+            color: #60a5fa;
+            padding: 5px 20px;
+            border-radius: 50px;
+            margin: 5px;
+            display: inline-block;
+            font-weight: 500;
+        }
+
+        #display {
+            color: #2563eb; 
+            font-weight: 800;
+            margin-top: 20px;
+            text-shadow: 1px 1px 0px white;
+        }
+
+        .navbar-brand {
+            color: #60a5fa !important;
+            font-weight: 800;
+        }
+
+    
+        .form-control {
+            border: 2px solid #bde0fe !important;
+            border-radius: 15px;
+            color: #4a6a8a;
+        }
+
+        .text-info { color: #60a5fa !important; }
+        .text-warning { color: #4a6a8a !important; font-weight: 600; }
     </style>
 </head>
 <body>
 
-  <nav class="navbar navbar-expand-lg">
-  <div class="container-fluid">
-
-    <a class="navbar-brand" href="#"></a>
-
-    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mynavbar">
-      <span class="navbar-toggler-icon"></span>
-    </button>
-
-    <div class="collapse navbar-collapse" id="mynavbar">
-      <ul class="navbar-nav me-auto">
-      </ul>
-
-      <form class="d-flex">
-        <input class="form-control me-2" type="text" placeholder="Search">
-        <button class="" type="button">Search</button>
-      </form>
+<nav class="navbar navbar-expand-lg">
+    <div class="container-fluid">
+        <h2 class="navbar-brand">ShoeLocator</h2>
+        <form class="d-flex">
+            <input class="form-control me-2 bg-white" type="text" placeholder="Search areas...">
+            <button class="btn btn-outline-primary" type="button">Search</button>
+        </form>
     </div>
-  </div>
 </nav>
 
-<h1 class="text-center text-white" id="head1"></h1>
-        <h1 text-light>Product Locator</h1>
+<h1 class="mt-4" style="color: #4a6a8a; font-weight: 800;">Product Locator</h1>
+<br>
 
-        <br><br>    
-
-<div class="container bg-dark">
-    <details class="ontoggle">
-        <h1 class="text-center text-light" id="head1"></h1>
-        <p text-light>Want to find good, affordable, shoes in your area?</p>
-
-        <br>
-
-        <summary class="text-white">Instructions:</summary>
-        <p id="instruct" class="text-center"></p>
-</details>
-
-<br><br>
-
-<form action="#">
-        <label for="num1">Your budget:</label>
-        <input type="number" id="num1" class="form-control" placeholder="Number" required>
-        <br>
-
-        <button type="submit" class="btn btn-primary text-white" onmouseover="calculate()">Find
-        </button>   
-
-        <br><br>
-        <br><br>
-
-        <button type="submit" class="btn btn-primary text-white dropdown-toggle" onmouseover="calculate()">Brands & Discounts</button> 
-
-    </form>
-
-<p id="display" class="text-center display-6"></p>
-
-    <script>
-        function calculate(){
-            var num1 = document.getElementById('num1').value;
-            var sum = Number(num1) + Number(num2);
-            var compare = Number(num1) >= Number(num2);
-            
-            //alert("The sum of 2 numbers is: " + sum + "\n" + "Is num1 greater than or equal to num2? " + compare); //concatenation
-            document.getElementById('display').innerHTML = "The sum of 2 numbers is: " + sum + "<br>" + "Is num1 greater than or equal to num2? " + compare;
-        }
-    
-    document.getElementById('instruct').innerHTML = "Enter your budget and we'll search the area!";
-
-</script>
+<div class="main-box">
+    <details>
+        <summary class="h5 text-info" style="cursor: pointer;">View Instructions</summary>
+        <p id="instruct" class="mt-2 text-muted italic"></p>
+    </details>
 
     <br>
 
-    <button type="button" class="btn btn-primary" onclick="document.getElementById('result').innerHTML= num1;">Discount</button>
-   <!-- <button type="button" class="btn btn-primary" onclick="alert(num1);">Answer</button>
-
-    <br><br>
-
-    <button type="button" class="btn btn-info" onclick="document.write(num1);">Answer</button>
-
-    <br><br>-->
-    </script>
+    <div class="mb-4">
+        <label for="num1" class="form-label fw-bold">Enter your budget (₱):</label>
+        <input type="number" id="num1" class="form-control text-center bg-white" placeholder="0.00">
+        
+        <div class="form-check mt-3 text-start d-inline-block">
+            <input class="form-check-input" type="checkbox" id="isEligible">
+            <label class="form-check-label text-warning" for="isEligible">
+                Student/Senior/PWD (Apply 20% Discount)
+            </label>
         </div>
+    </div>
+
+    <button class="btn btn-baby-blue w-100" onclick="calculate()">Find Shoes</button>
+
+    <div id="display" class="display-6 mt-4"></div>
+
+    <hr style="border-top: 2px solid #bde0fe; opacity: 1;" class="mt-5">
+
+    <div class="mt-4">
+        <p class="small text-uppercase fw-bold text-muted">Partner Brands</p>
+        <span class="brand-badge shadow-sm">Nike</span>
+        <span class="brand-badge shadow-sm">Adidas</span>
+        <span class="brand-badge shadow-sm">Puma</span>
+    </div>
+
+<script>
+    document.getElementById('instruct').innerHTML = "Enter your budget and we'll search the area for the best eligible price!";
+
+    function calculate() {
+        var budget = document.getElementById('num1').value;
+        var check = document.getElementById('isEligible').checked;
+        var finalPrice = Number(budget);
+
+        if (budget === "" || budget <= 0) {
+            alert("Please enter a valid budget.");
+            return;
+        }
+
+        if (check == true) {
+            finalPrice = budget * 0.80;
+            document.getElementById('display').innerHTML = "Eligible Price: ₱" + finalPrice.toLocaleString();
+        } else {
+            document.getElementById('display').innerHTML = "Standard Price: ₱" + finalPrice.toLocaleString();
+        }
+    }
+</script>
 
 </body>
 </html>
